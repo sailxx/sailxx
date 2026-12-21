@@ -8,13 +8,6 @@
   <img src="assets/featured.svg" width="100%" alt="Featured projects: FITTER-AI estimates calories from meal photos, Okto helps you plan your day, Tobi monitors AI coding agents, and TrayMixer controls per-app volume from the system tray.">
 </p>
 
-## Featured projects
-
-- [FITTER-AI](https://github.com/sailxx/FITTER-AI) is a Telegram bot that estimates calories from a photo of your meal.
-- [Okto](https://github.com/sailxx/Okto) is a planner for Android, Windows, and the web, with tasks, a calendar, and a focus timer.
-- [Tobi](https://github.com/sailxx/Tobi) monitors Claude Code, Codex, and Cursor on Windows 11 and lets you approve actions in one click.
-- [TrayMixer](https://github.com/sailxx/TrayMixer) controls per-app volume from the system tray on Windows 11 and Linux (preview).
-
 ## About me
 
 I'm Vlad, a young, ambitious developer who loves technology and programming. I'm always learning, sharpening my skills, and putting what I learn into practice. You'll find me on GitHub most days, working on my repositories, shipping updates, and experimenting with new ideas.
