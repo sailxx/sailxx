@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://t.me/arkhitkovv">Telegram</a> ·
-  <a href="https://leetcode.com/u/sailixx/">LeetCode</a> ·
-  <a href="README.ru.md">Русский</a>
+  <a href="https://leetcode.com/u/sailixx/">LeetCode</a>
 </p>
 
 ## About me
@@ -14,7 +13,7 @@ I'm Vlad, a developer who builds apps and desktop tools and experiments with UI 
 
 - **Languages** · TypeScript, JavaScript, Kotlin, C#, HTML, CSS
 - **Tools** · VS Code, Android Studio
-- **Platforms** · Windows 11, Fedora Linux
+- **Platforms** · Windows 11, Arch Linux
 - **Spoken languages** · Russian, English, Italian
 
 ## Featured projects
