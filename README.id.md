@@ -1,11 +1,15 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · **Bahasa Indonesia** · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad (sailxx) — profil pengembang, proyek, dan informasi kontak.">
+  <img src="assets/hero-winter.svg" width="100%" alt="Vlad (sailxx) — profil pengembang, proyek, dan informasi kontak.">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="Proyek unggulan: FITTER - AI memperkirakan kalori dari foto makanan, Okto membantu Anda merencanakan hari Anda, Tobi memonitor agen pengkodean AI, dan TrayMixer mengontrol volume per aplikasi dari baki sistem.">
+  <img src="assets/featured-winter.svg" width="100%" alt="Proyek unggulan: FITTER - AI memperkirakan kalori dari foto makanan, Okto membantu Anda merencanakan hari Anda, Tobi memonitor agen pengkodean AI, dan TrayMixer mengontrol volume per aplikasi dari baki sistem.">
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Proyek unggulan
