@@ -1,19 +1,37 @@
-**English** · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
-
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Vlad (sailxx) — developer profile, projects, and contact information.">
+  <img src="assets/hero.svg" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="Featured projects: FITTER-AI estimates calories from meal photos, Okto helps you plan your day, Tobi monitors AI coding agents, and TrayMixer controls per-app volume from the system tray.">
+  <a href="https://t.me/arkhitkovv">Telegram</a> ·
+  <a href="https://leetcode.com/u/sailixx/">LeetCode</a> ·
+  <a href="README.ru.md">Русский</a>
 </p>
 
 ## About me
 
-I'm Vlad, a young, ambitious developer who loves technology and programming. I'm always learning, sharpening my skills, and putting what I learn into practice. You'll find me on GitHub most days, working on my repositories, shipping updates, and experimenting with new ideas.
+I'm Vlad, a developer who builds apps and desktop tools and experiments with UI design. I enjoy turning ideas into practical projects, learning new technologies, and building PCs.
 
-I use Windows 11 and Fedora Linux with VS Code and Android Studio. I work with JavaScript, TypeScript, Kotlin, C#, HTML, CSS, JSON, and SVG. I speak Russian, English, and Italian, and I enjoy UI design, games, and building PCs.
+- **Languages** · TypeScript, JavaScript, Kotlin, C#, HTML, CSS
+- **Tools** · VS Code, Android Studio
+- **Platforms** · Windows 11, Fedora Linux
+- **Spoken languages** · Russian, English, Italian
 
-## Contact
+## Featured projects
 
-[Telegram @arkhitkovv](https://t.me/arkhitkovv) · [LeetCode @sailixx](https://leetcode.com/u/sailixx/)
+| [FITTER-AI](https://github.com/sailxx/FITTER-AI) | [Okto](https://github.com/sailxx/Okto) |
+| --- | --- |
+| A Telegram bot that estimates calories from meal photos. | A planner for Android, Windows, and the web with tasks, a calendar, and a focus timer. |
+| **Telegram · AI** | **Productivity · Cross-platform** |
+
+| [Tobi](https://github.com/sailxx/Tobi) | [TrayMixer](https://github.com/sailxx/TrayMixer) |
+| --- | --- |
+| A Windows 11 app for monitoring Claude Code, Codex, and Cursor and approving actions in one click. | A system tray mixer for per-app volume on Windows 11 and Linux (preview). |
+| **Desktop · Developer tools** | **Desktop · Audio** |
+
+<details>
+  <summary>README languages</summary>
+
+[English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
+
+</details>
