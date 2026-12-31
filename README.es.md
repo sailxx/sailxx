@@ -19,7 +19,7 @@
 
 Soy Vlad, un desarrollador joven y ambicioso al que le encanta la tecnología y la programación. Siempre estoy aprendiendo, perfeccionando mis habilidades y poniendo en práctica lo que aprendo. Me encontrarás en GitHub la mayoría de los días, trabajando en mis repositorios, enviando actualizaciones y experimentando con nuevas ideas.
 
-Utilizo Windows 11 y Fedora Linux con VS Code y Android Studio. Trabajo con JavaScript, TypeScript, Kotlin, C#, HTML, CSS, JSON y SVG. Hablo ruso, inglés e italiano y disfruto del diseño, los juegos y la construcción de PC del UI.
+Utilizo Windows 11 y Arch Linux con VS Code y Android Studio. Trabajo con JavaScript, TypeScript, Kotlin, C#, HTML, CSS, JSON y SVG. Hablo ruso, inglés e italiano y disfruto del diseño, los juegos y la construcción de PC del UI.
 
 ## Contacto
 
