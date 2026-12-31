@@ -1,11 +1,15 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · **한국어** · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad( sailxx ) — 개발자 프로필, 프로젝트 및 연락처 정보.">
+  <img src="assets/hero-winter.svg" width="100%" alt="Vlad( sailxx ) — 개발자 프로필, 프로젝트 및 연락처 정보.">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="주요 프로젝트: FITTER - AI는 식사 사진에서 칼로리를 추정하고, Okto는 하루 계획을 세우는 데 도움을 주고, Tobi는 AI 코딩 에이전트를 모니터링하고, TrayMixer는 시스템 트레이에서 앱별 볼륨을 제어합니다.">
+  <img src="assets/featured-winter.svg" width="100%" alt="주요 프로젝트: FITTER - AI는 식사 사진에서 칼로리를 추정하고, Okto는 하루 계획을 세우는 데 도움을 주고, Tobi는 AI 코딩 에이전트를 모니터링하고, TrayMixer는 시스템 트레이에서 앱별 볼륨을 제어합니다.">
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## 주요 프로젝트
