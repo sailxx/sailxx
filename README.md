@@ -25,7 +25,7 @@ I'm Vlad, a developer who builds apps and desktop tools and experiments with UI 
 | **Desktop · Developer tools** | **Desktop · Audio** |
 
 <p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
+  <img src="assets/activity.svg?v=2" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 <details>
