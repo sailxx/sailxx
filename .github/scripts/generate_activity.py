@@ -5,6 +5,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 import re
 import sys
+from svg_typography import outline_text
 
 
 class CalendarParser(HTMLParser):
@@ -56,12 +57,6 @@ def render():
         f'<text x="848" y="34" text-anchor="end" font-size="13" fill="#784b18">{total:,} contributions · last year</text>',
         "<path d=\"M32 52H848\" stroke=\"#e2d5c4\"/>",
     ]
-    # Reuse the exact monospace face embedded in the profile card.
-    hero = (Path(__file__).resolve().parents[2] / "assets" / "hero-arch.svg").read_text(encoding="utf-8")
-    font = re.search(r'@font-face\{font-family:"M";[^}]+\}', hero)
-    if not font:
-        raise RuntimeError("Profile monospace font not found")
-    parts.insert(1, "<style>" + font.group(0) + "</style>")
     last_month = None
     last_label = -100
     for day, level, count in days:
@@ -82,7 +77,7 @@ def render():
     for index, color in enumerate(colors):
         parts.append(f'<rect x="{723 + index * 19}" y="213" width="13" height="13" rx="2" fill="{color}"/>')
     parts.extend(['<text x="823" y="224" font-size="11" fill="#655c51">More</text>', '</g></svg>\n'])
-    return "\n".join(parts)
+    return outline_text("\n".join(parts))
 
 
 if __name__ == "__main__":
