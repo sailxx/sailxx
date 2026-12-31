@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-winter.svg" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
+  <img src="assets/hero-arch.svg" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
 </p>
 
 <p align="center">
