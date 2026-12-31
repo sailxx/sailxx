@@ -1,7 +1,7 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · **Français** · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Vlad ( sailxx ) — profil de développeur, projets et coordonnées.">
+  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — profil de développeur, projets et coordonnées.">
 </p>
 
 <p align="center">
