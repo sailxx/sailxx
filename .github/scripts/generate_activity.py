@@ -49,12 +49,14 @@ def render():
     colors = ["#eeece8", "#ecd5a9", "#d7a24b", "#ab7529", "#754710"]
     total = sum(count for _, _, count in days)
     parts = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="880" height="246" viewBox="0 0 880 246" role="img" aria-label="Public GitHub contribution calendar">',
-        '<rect x=".5" y=".5" width="879" height="245" rx="24" fill="#fff" stroke="#e2e2e6"/>',
-        '<g font-family="Consolas,ui-monospace,monospace">',
-        '<text x="32" y="34" font-size="15" font-weight="700" fill="#784b18">GitHub activity</text>',
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"880\" height=\"246\" viewBox=\"0 0 880 246\" role=\"img\" aria-label=\"Public GitHub contribution calendar\">",
+        "<rect x=\".5\" y=\".5\" width=\"879\" height=\"245\" rx=\"24\" fill=\"#fff\" stroke=\"#e2e2e6\"/>",
+        "<g font-family=\"Consolas,ui-monospace,monospace\">",
+        "<rect x=\"32\" y=\"13\" width=\"30\" height=\"30\" rx=\"8\" fill=\"#f8efdf\"/>",
+        "<path d=\"M38 31h5l3-9 4 14 3-8h4\" fill=\"none\" stroke=\"#784b18\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+        "<text x=\"74\" y=\"34\" font-size=\"16\" font-weight=\"700\" fill=\"#784b18\">GitHub activity</text>",
         f'<text x="848" y="34" text-anchor="end" font-size="13" fill="#784b18">{total:,} contributions · last year</text>',
-        '<path d="M32 46H848" stroke="#e2d5c4"/>',
+        "<path d=\"M32 52H848\" stroke=\"#e2d5c4\"/>",
     ]
     last_month = None
     last_label = -100
@@ -68,6 +70,7 @@ def render():
             last_label = x
         last_month = month
         parts.append(f'<rect x="{x}" y="{y}" width="12" height="13" rx="2" fill="{colors[level]}"><title>{day.isoformat()}: {count} contributions</title></rect>')
+    parts.append("<path d=\"M32 203H848\" stroke=\"#e9e3da\"/>")
     parts.extend([
         '<text x="33" y="224" font-size="12" fill="#655c51">Public contributions</text>',
         '<text x="690" y="224" font-size="11" fill="#655c51">Less</text>',
