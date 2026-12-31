@@ -51,11 +51,17 @@ def render():
     parts = [
         "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"880\" height=\"246\" viewBox=\"0 0 880 246\" role=\"img\" aria-label=\"Public GitHub contribution calendar\">",
         "<rect x=\".5\" y=\".5\" width=\"879\" height=\"245\" rx=\"24\" fill=\"#fff\" stroke=\"#e2e2e6\"/>",
-        "<g font-family=\"Consolas,ui-monospace,monospace\">",
+        "<g font-family=\"M,ui-monospace,Consolas,monospace\">",
         "<text x=\"32\" y=\"34\" font-size=\"16\" font-weight=\"700\" fill=\"#784b18\">GitHub activity</text>",
         f'<text x="848" y="34" text-anchor="end" font-size="13" fill="#784b18">{total:,} contributions · last year</text>',
         "<path d=\"M32 52H848\" stroke=\"#e2d5c4\"/>",
     ]
+    # Reuse the exact monospace face embedded in the profile card.
+    hero = (Path(__file__).resolve().parents[2] / "assets" / "hero-arch.svg").read_text(encoding="utf-8")
+    font = re.search(r'@font-face\{font-family:"M";[^}]+\}', hero)
+    if not font:
+        raise RuntimeError("Profile monospace font not found")
+    parts.insert(1, "<style>" + font.group(0) + "</style>")
     last_month = None
     last_label = -100
     for day, level, count in days:
