@@ -54,7 +54,6 @@ def render():
         '<g font-family="Consolas,ui-monospace,monospace">',
         '<text x="32" y="34" font-size="15" font-weight="700" fill="#784b18">GitHub activity</text>',
         f'<text x="848" y="34" text-anchor="end" font-size="13" fill="#784b18">{total:,} contributions · last year</text>',
-        '<g aria-hidden="true"><path d="M183 27l9-5-3 8-8 2z M187 28l7 2-6 5-7-3z" fill="#56846c"/><circle cx="184" cy="30" r="2.5" fill="#c74a46"/></g>',
         '<path d="M32 46H848" stroke="#e2d5c4"/>',
     ]
     last_month = None
