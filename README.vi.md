@@ -1,11 +1,15 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · **Tiếng Việt**
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — hồ sơ nhà phát triển, dự án và thông tin liên hệ.">
+  <img src="assets/hero-winter.svg" width="100%" alt="Vlad ( sailxx ) — hồ sơ nhà phát triển, dự án và thông tin liên hệ.">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="Các dự án nổi bật: FITTER - AI ước tính lượng calo từ ảnh bữa ăn, Okto giúp bạn lập kế hoạch cho ngày của mình, Tobi giám sát các tác nhân mã hóa AI và TrayMixer kiểm soát âm lượng trên mỗi ứng dụng từ khay hệ thống.">
+  <img src="assets/featured-winter.svg" width="100%" alt="Các dự án nổi bật: FITTER - AI ước tính lượng calo từ ảnh bữa ăn, Okto giúp bạn lập kế hoạch cho ngày của mình, Tobi giám sát các tác nhân mã hóa AI và TrayMixer kiểm soát âm lượng trên mỗi ứng dụng từ khay hệ thống.">
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Dự án nổi bật
