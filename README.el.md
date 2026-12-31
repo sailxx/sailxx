@@ -1,11 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **Ελληνικά** · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-winter.svg" width="100%" alt="Vlad (sailxx) — προφίλ προγραμματιστή, έργα και στοιχεία επικοινωνίας.">
+  <img src="assets/hero-arch.svg" width="100%" alt="Vlad (sailxx) — προφίλ προγραμματιστή, έργα και στοιχεία επικοινωνίας.">
 </p>
 
 <p align="center">
-  <img src="assets/featured-winter.svg" width="100%" alt="Επιλεγμένα έργα: Το FITTER - AI υπολογίζει τις θερμίδες από φωτογραφίες γευμάτων, το Okto σας βοηθά να προγραμματίσετε την ημέρα σας, το Tobi παρακολουθεί τους κωδικοποιητές AI και το TrayMixer ελέγχει τον όγκο ανά εφαρμογή από το δίσκο συστήματος.">
+  <img src="assets/featured.svg" width="100%" alt="Επιλεγμένα έργα: Το FITTER - AI υπολογίζει τις θερμίδες από φωτογραφίες γευμάτων, το Okto σας βοηθά να προγραμματίσετε την ημέρα σας, το Tobi παρακολουθεί τους κωδικοποιητές AI και το TrayMixer ελέγχει τον όγκο ανά εφαρμογή από το δίσκο συστήματος.">
 </p>
 
 <p align="center">
