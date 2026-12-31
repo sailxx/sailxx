@@ -19,7 +19,7 @@
 
 Is mise Vlad, forbróir óg, uaillmhianach a bhfuil grá aige do theicneolaíocht agus do ríomhchlárú. Bím i gcónaí ag foghlaim, ag géarú mo scileanna, agus ag cur an méid a fhoghlaimím i bhfeidhm. Gheobhaidh tú mé ar GitHub an chuid is mó de na laethanta, ag obair ar mo stórtha, ag seoladh nuashonruithe, agus ag triail smaointe nua.
 
-Úsáidim Windows 11 agus Fedora Linux le Cód VS agus Android Studio. Oibrím le JavaScript, TypeScript, Kotlin, C#, HTML , CSS , JSON , agus SVG . Labhraím Rúisis, Béarla agus Iodáilis, agus bainim taitneamh as dearadh UI, cluichí agus ríomhairí a thógáil.
+Úsáidim Windows 11 agus Arch Linux le Cód VS agus Android Studio. Oibrím le JavaScript, TypeScript, Kotlin, C#, HTML , CSS , JSON , agus SVG . Labhraím Rúisis, Béarla agus Iodáilis, agus bainim taitneamh as dearadh UI, cluichí agus ríomhairí a thógáil.
 
 ## Teagmháil
 
