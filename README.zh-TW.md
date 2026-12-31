@@ -1,11 +1,15 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — 開發人員簡介、專案和聯絡資訊。">
+  <img src="assets/hero-winter.svg" width="100%" alt="Vlad ( sailxx ) — 開發人員簡介、專案和聯絡資訊。">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="特色項目：FITTER - AI 根據用餐照片估算卡路里，Okto 可協助您規劃一天，Tobi 監控 AI 編碼代理，TrayMixer 控制系統托盤中每個應用程式的音量。">
+  <img src="assets/featured-winter.svg" width="100%" alt="特色項目：FITTER - AI 根據用餐照片估算卡路里，Okto 可協助您規劃一天，Tobi 監控 AI 編碼代理，TrayMixer 控制系統托盤中每個應用程式的音量。">
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## 特色項目
