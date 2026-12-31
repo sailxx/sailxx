@@ -1,11 +1,15 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · **Українська** · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Влад ( sailxx ) — профіль розробника, проекти та контактна інформація.">
+  <img src="assets/hero-winter.svg" width="100%" alt="Влад ( sailxx ) — профіль розробника, проекти та контактна інформація.">
 </p>
 
 <p align="center">
-  <img src="assets/featured.svg" width="100%" alt="Рекомендовані проекти: FITTER - AI оцінює калорії за фотографіями їжі, Okto допомагає вам спланувати свій день, Tobi відстежує агенти кодування AI, а TrayMixer контролює гучність для кожної програми з панелі завдань.">
+  <img src="assets/featured-winter.svg" width="100%" alt="Рекомендовані проекти: FITTER - AI оцінює калорії за фотографіями їжі, Okto допомагає вам спланувати свій день, Tobi відстежує агенти кодування AI, а TrayMixer контролює гучність для кожної програми з панелі завдань.">
+</p>
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Рекомендовані проекти
