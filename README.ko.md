@@ -19,7 +19,7 @@
 
 저는 기술과 프로그래밍을 사랑하는 젊고 야심찬 개발자 Vlad입니다. 나는 항상 배우고, 기술을 연마하고, 배운 것을 실천에 옮기고 있습니다. 대부분의 날 GitHub에서 저를 만나실 수 있으며, 리포지토리 작업을 하고, 업데이트를 제공하고, 새로운 아이디어를 실험하고 있습니다.
 
-저는 VS 코드 및 Android Studio와 함께 Windows 11 및 Fedora Linux를 사용합니다. 저는 JavaScript, TypeScript, Kotlin, C#, HTML , CSS , JSON 및 SVG 를 사용하여 작업합니다. 저는 러시아어, 영어, 이탈리아어를 구사하며 UI 디자인, 게임, PC 구축을 즐깁니다.
+저는 VS 코드 및 Android Studio와 함께 Windows 11 및 Arch Linux를 사용합니다. 저는 JavaScript, TypeScript, Kotlin, C#, HTML , CSS , JSON 및 SVG 를 사용하여 작업합니다. 저는 러시아어, 영어, 이탈리아어를 구사하며 UI 디자인, 게임, PC 구축을 즐깁니다.
 
 ## 연락하다
 
