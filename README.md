@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
+  <img src="assets/hero-winter.svg" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
 </p>
 
 <p align="center">
@@ -11,10 +11,6 @@
 
 I'm Vlad, a developer who builds apps and desktop tools and experiments with UI design. I enjoy turning ideas into practical projects, learning new technologies, and building PCs.
 
-- **Languages** · TypeScript, JavaScript, Kotlin, C#, HTML, CSS
-- **Tools** · VS Code, Android Studio
-- **Platforms** · Windows 11, Arch Linux
-- **Spoken languages** · Russian, English, Italian
 
 ## Featured projects
 
@@ -27,6 +23,10 @@ I'm Vlad, a developer who builds apps and desktop tools and experiments with UI 
 | --- | --- |
 | A Windows 11 app for monitoring Claude Code, Codex, and Cursor and approving actions in one click. | A system tray mixer for per-app volume on Windows 11 and Linux (preview). |
 | **Desktop · Developer tools** | **Desktop · Audio** |
+
+<p align="center">
+  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
+</p>
 
 <details>
   <summary>README languages</summary>
