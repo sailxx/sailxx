@@ -1,11 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Polski** · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-winter.svg" width="100%" alt="Vlad ( sailxx ) — profil programisty, projekty i dane kontaktowe.">
+  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — profil programisty, projekty i dane kontaktowe.">
 </p>
 
 <p align="center">
-  <img src="assets/featured-winter.svg" width="100%" alt="Wyróżnione projekty: FITTER - AI szacuje kalorie na podstawie zdjęć posiłków, Okto pomaga zaplanować dzień, Tobi monitoruje agenty kodujące AI, a TrayMixer kontroluje głośność poszczególnych aplikacji z zasobnika systemowego.">
+  <img src="assets/featured.svg" width="100%" alt="Wyróżnione projekty: FITTER - AI szacuje kalorie na podstawie zdjęć posiłków, Okto pomaga zaplanować dzień, Tobi monitoruje agenty kodujące AI, a TrayMixer kontroluje głośność poszczególnych aplikacji z zasobnika systemowego.">
 </p>
 
 <p align="center">
