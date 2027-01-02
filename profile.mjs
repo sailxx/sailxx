@@ -40,7 +40,7 @@ const MOTION = `<style>
 .snow-1{animation-delay:-4s}
 .portrait-head,.portrait-cup,.winter-hat{transform-box:fill-box}
 .portrait-head{transform-origin:50% 93%;animation:nod 10s ease-in-out infinite}
-.portrait-cup{transform-origin:0 85%;animation:toast 10s ease-in-out infinite}
+.portrait-cup{transform-origin:4px 87%;animation:toast 10s ease-in-out infinite}
 .winter-hat{transform-origin:48% 93%;animation:hat-sway 10s ease-in-out infinite}
 .portrait-eyes{animation:blink 10s step-end infinite}
 .portrait-lids{opacity:0;animation:lids 10s step-end infinite}
@@ -48,11 +48,11 @@ const MOTION = `<style>
 .steam-1{animation-delay:-1.67s}.steam-2{animation-delay:-3.33s}
 @keyframes snowfall{from{transform:translateY(0)}to{transform:translateY(var(--fall))}}
 @keyframes nod{0%,12%,58%,100%{transform:none}32%{transform:rotate(2deg) translateY(.5px)}78%{transform:rotate(-.8deg)}}
-@keyframes toast{0%,12%,58%,100%{transform:none}32%{transform:translateY(-4px) rotate(-5deg)}}
+@keyframes toast{0%,12%,62%,100%{transform:none}33%,38%{transform:rotate(-8deg)}}
 @keyframes hat-sway{0%,15%,66%,100%{transform:none}36%{transform:rotate(1.7deg)}80%{transform:rotate(-1.3deg)}}
 @keyframes blink{0%,31%,83%,100%{opacity:1}30%,82%{opacity:0}}
 @keyframes lids{0%,31%,83%,100%{opacity:0}30%,82%{opacity:1}}
-@keyframes steam{0%,100%{opacity:0}24%{opacity:.55}100%{transform:translate(8px,-24px)}}
+@keyframes steam{0%,100%{opacity:0}24%{opacity:.68}100%{transform:translate(9px,-28px)}}
 @media (prefers-reduced-motion:reduce){
   .snow,.portrait-head,.portrait-cup,.winter-hat,.portrait-eyes,.portrait-lids,.portrait-steam{animation:none}
   .steam-0{opacity:.32}
