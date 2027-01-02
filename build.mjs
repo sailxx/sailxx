@@ -151,13 +151,17 @@ const WINTER_HAT = `<g class="winter-hat">
 <path fill="#fffdf5" d="M180 90h12v6h-12z"/>
 </g>`;
 
-function winterMug(x, y, forearm) {
+function winterMug(x, y) {
   const steam = [7, 16, 23].map((left, puff) =>
     `<path class="portrait-steam steam-${puff}" d="M${left} 0v-4h3v-4h3v4h-3v4z"/>`
   ).join("");
   return `<g transform="translate(${x} ${y})">
+<g transform="translate(40 0) scale(-1 1)">
 <path fill="#674551" fill-rule="evenodd" d="M32 10h13v3h5v5h3v11h-3v5h-5v3H32zM37 17v12h7v-3h3v-6h-3v-3z"/>
 <path fill="#dfb9a2" d="M36 13h9v3h4v4h2v7h-3v-7h-4v-3h-8z"/>
+</g>
+<path fill="#af765e" d="M-30 54h6v-6h6v-9h6v-5h7v8h-4v7h-6v6h-6v5h-9z"/>
+<path fill="#dfaa8b" d="M-30 54h6v-6h6v-9h6v-2h6v4h-6v6h-6v6h-6v4h-6z"/>
 <path fill="#674551" d="M5 0h27v3h5v4h3v25h-3v5h-5v3H8v-3H3v-5H0V7h2V3h3z"/>
 <path fill="#f3dcc2" d="M3 9h34v22h-3v4h-5v2H10v-2H6v-4H3z"/>
 <path fill="#d2a58f" d="M30 10h7v21h-3v4h-5v2H12v-3h12v-3h6z"/>
@@ -166,10 +170,9 @@ function winterMug(x, y, forearm) {
 <path fill="#fff1d8" d="M6 12h4v8H6zM5 3h27v3h5v3h-5v3H5V9H3V6h2z"/>
 <path fill="#69402c" d="M7 6h23v2h3v1H7z"/>
 <path fill="#b77e56" d="M8 6h11v2H8z"/>
-${steam}</g>
-${forearm}
-<path transform="translate(${x} ${y})" fill="#af765e" d="M-10 33h6v-6h4v-7h5v3h2v9H4v6H-8z"/>
-<path transform="translate(${x} ${y})" fill="#efbb9d" d="M-7 32h5v-6h3v-5h4v8H2v4h-9z"/>`;
+<path fill="#af765e" d="M-18 39h3v-9h3v-5h6v3h3v7h-3v5h-6v3h-6z"/>
+<path fill="#efbb9d" d="M-15 33h3v-5h6v3h-3v4h-6z"/>
+${steam}</g>`;
 }
 
 function character(x0, y0, px, { headwear = "", winter = false } = {}) {
@@ -187,7 +190,7 @@ function character(x0, y0, px, { headwear = "", winter = false } = {}) {
         eyes += rect(left, top, n * px, px, PIX[c]);
         if (c === "E") lids += rect(left, top + 3, n * px, 2, PIX.A);
       } else if ("MmCFf".includes(c)) {
-        if (!winter || "Ff".includes(c)) arm += rect(left, top, n * px, px, PIX[c]);
+        if (!winter) arm += rect(left, top, n * px, px, PIX[c]);
       } else if (c !== ".") {
         const run = rect(left, top, n * px, px, PIX[c]);
         if (y < 23) head += run;
@@ -197,7 +200,7 @@ function character(x0, y0, px, { headwear = "", winter = false } = {}) {
     }
   });
   if (winter) {
-    arm = winterMug(x0 + 24 * px, y0 + 20 * px, arm);
+    arm = winterMug(x0 + 24 * px, y0 + 20 * px);
   } else {
     arm += [0, 1, 2].map((puff) =>
       `<path class="portrait-steam steam-${puff}" d="M${x0 + (25 + puff) * px} ${y0 + 19 * px}h6v-6h6v6h-6v6h-6z"/>`
