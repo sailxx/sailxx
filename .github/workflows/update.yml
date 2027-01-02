@@ -7,6 +7,7 @@ on:
     paths:
       - README.md
       - build.mjs
+      - profile.mjs
       - kit.mjs
       - hero-char.txt
       - logos.mjs

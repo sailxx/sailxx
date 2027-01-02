@@ -47,36 +47,40 @@ def render():
         raise RuntimeError("GitHub contribution calendar was incomplete; keeping the previous image.")
     first = days[0][0]
     sunday = first - timedelta(days=(first.weekday() + 1) % 7)
-    colors = ["#eeece8", "#ecd5a9", "#d7a24b", "#ab7529", "#754710"]
+    colors = ["#eee8df", "#eacb91", "#d6a049", "#ad7326", "#784b18"]
     total = sum(count for _, _, count in days)
+    active = sum(count > 0 for _, _, count in days)
     parts = [
-        "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"880\" height=\"246\" viewBox=\"0 0 880 246\" role=\"img\" aria-label=\"Public GitHub contribution calendar\">",
-        "<rect x=\".5\" y=\".5\" width=\"879\" height=\"245\" rx=\"24\" fill=\"#fff\" stroke=\"#e2e2e6\"/>",
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="880" height="271" viewBox="0 0 880 271" role="img" aria-label="Public GitHub activity over the last year: {total:,} contributions across {active} active days">',
+        '<rect x=".5" y=".5" width="879" height="270" rx="24" fill="#fffdf9" stroke="#ded8cc"/>',
         "<g font-family=\"M,ui-monospace,Consolas,monospace\">",
-        "<text x=\"32\" y=\"34\" font-size=\"16\" font-weight=\"700\" fill=\"#784b18\">GitHub activity</text>",
-        f'<text x="848" y="34" text-anchor="end" font-size="13" fill="#784b18">{total:,} contributions · last year</text>',
-        "<path d=\"M32 52H848\" stroke=\"#e2d5c4\"/>",
+        '<rect x="28" y="23" width="5" height="41" rx="2.5" fill="#b8792e"/>',
+        '<text x="47" y="42" font-size="24" font-weight="700" fill="#22232a">GitHub activity</text>',
+        '<text x="48" y="63" font-size="13" fill="#495160">Public contributions - last year</text>',
+        f'<text x="676" y="42" text-anchor="end" font-size="24" font-weight="700" fill="#784b18">{total:,}</text>',
+        '<text x="676" y="63" text-anchor="end" font-size="13" fill="#495160">contributions</text>',
+        '<path d="M699 26V64" stroke="#ded8cc"/>',
+        f'<text x="848" y="42" text-anchor="end" font-size="24" font-weight="700" fill="#784b18">{active}</text>',
+        '<text x="848" y="63" text-anchor="end" font-size="13" fill="#495160">active days</text>',
+        '<path d="M32 79H848" stroke="#ded8cc"/>',
     ]
     last_month = None
     last_label = -100
     for day, level, count in days:
         week = (day - sunday).days // 7
         row = (day.weekday() + 1) % 7
-        x, y = 33 + week * 15, 80 + row * 17
+        x, y = 33 + week * 15, 107 + row * 17
         month = (day.year, day.month)
-        if month != last_month and x - last_label >= 39:
-            parts.append(f'<text x="{x}" y="69" font-size="11" fill="#655c51">{day:%b}</text>')
+        if month != last_month and day.day <= 7 and x - last_label >= 39:
+            parts.append(f'<text x="{x}" y="98" font-size="12" fill="#495160">{day:%b}</text>')
             last_label = x
         last_month = month
         parts.append(f'<rect x="{x}" y="{y}" width="12" height="13" rx="2" fill="{colors[level]}"><title>{day.isoformat()}: {count} contributions</title></rect>')
-    parts.append("<path d=\"M32 203H848\" stroke=\"#e9e3da\"/>")
-    parts.extend([
-        '<text x="33" y="224" font-size="12" fill="#655c51">Public contributions</text>',
-        '<text x="690" y="224" font-size="11" fill="#655c51">Less</text>',
-    ])
+    parts.append('<path d="M32 233H848" stroke="#ded8cc"/>')
+    parts.append('<text x="675" y="254" font-size="12" fill="#495160">Less</text>')
     for index, color in enumerate(colors):
-        parts.append(f'<rect x="{723 + index * 19}" y="213" width="13" height="13" rx="2" fill="{color}"/>')
-    parts.extend(['<text x="823" y="224" font-size="11" fill="#655c51">More</text>', '</g></svg>\n'])
+        parts.append(f'<rect x="{716 + index * 19}" y="243" width="13" height="13" rx="2" fill="{color}"/>')
+    parts.extend(['<text x="848" y="254" text-anchor="end" font-size="12" fill="#495160">More</text>', '</g></svg>\n'])
     return outline_text("\n".join(parts))
 
 

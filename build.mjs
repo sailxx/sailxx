@@ -6,6 +6,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createKit } from "./kit.mjs";
 import { buildLogos } from "./logos.mjs";
+import { winterHero } from "./profile.mjs";
 
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
 const OUT = arg("--out", "assets");
@@ -137,7 +138,20 @@ const PIX = {
   W: "#151518", w: "#2b2b30", J: "#202125", j: "#111215", d: "#383a40",
   F: "#dfaa8b", f: "#af765e", M: "#e4e1da", m: "#b7b1a8", C: "#704729", B: "#18191c", b: "#696a6e",
 };
-function character(x0, y0, px) {
+const WINTER_HAT = `<g class="winter-hat">
+<path fill="#68252a" d="M108 36h30v6h12v6h12v6h6v6h6v12h6v12h6v12h-12V84h-12v-6h-6v12h6v12H60V90h6V78h6V66h6V54h12v-6h12v-6h6z"/>
+<path fill="#b52d36" d="M108 42h30v6h12v6h12v6h6v12h6v12h6v6h-6V78h-12v-6h-12v6h-6v12H66v-6h6V72h6V60h12v-6h12v-6h6z"/>
+<path fill="#e25150" d="M102 48h24v6h-18v6H96v6h-6v12H78V66h6V60h12v-6h6z"/>
+<path fill="#90242d" d="M138 60h12v6h12v6h6v12h6v6h-6V78h-12v-6h-6v12h-6v6h-24v-6h18v-6h6V66h-6z"/>
+<path fill="#68252a" d="M60 96h12v-6h18v-6h48v6h18v6h12v6h6v12h-12v-6h-18v-6h-54v6H72v6H60z"/>
+<path fill="#d4c6ab" d="M60 96h12v-6h18v-6h48v6h18v6h12v6h6v12h-12v-6h-18v-6H90v6H72v6H60z"/>
+<path fill="#fff5df" d="M66 96h12v-6h18v-6h36v6h18v6h12v6h6v6h-12v-6h-18v-6H90v6H72v6h-6z"/>
+<path fill="#d4c6ab" d="M180 84h12v6h6v12h-6v6h-12v-6h-6V90h6z"/>
+<path fill="#fff5df" d="M180 90h12v6h6v6h-12v6h-6v-6h-6v-6h6z"/>
+<path fill="#fffdf5" d="M180 90h12v6h-12z"/>
+</g>`;
+
+function character(x0, y0, px, headwear = "") {
   let body = "", head = "", eyes = "", lids = "", arm = "";
   const rect = (x, y, w, h, fill) =>
     `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
@@ -164,7 +178,7 @@ function character(x0, y0, px) {
   const steam = [0, 1, 2].map((puff) =>
     `<path class="portrait-steam steam-${puff}" d="M${x0 + (25 + puff) * px} ${y0 + 19 * px}h6v-6h6v6h-6v6h-6z"/>`
   ).join("");
-  return `<g class="portrait-head">${head}<g class="portrait-eyes">${eyes}</g><g class="portrait-lids">${lids}</g></g>
+  return `<g class="portrait-head">${head}<g class="portrait-eyes">${eyes}</g><g class="portrait-lids">${lids}</g>${headwear}</g>
 ${body}<g class="portrait-cup">${arm}${steam}</g>`;
 }
 const gh = (...a) => execFileSync("gh", ["api", ...a], { encoding: "utf8", timeout: 60_000 }).trim();
@@ -386,6 +400,11 @@ function footer(color, mode) {
 // ---------- сборка: цвет проекта в свечении, фоне, рамке, имени и кнопке ----------
 const CARD = { pill: "accent", chev: true, tint: true, name: true };
 const HERO = { glow: true, tint: true, rainbow: true };
+fs.mkdirSync(OUT, { recursive: true });
+const portrait = character(42, 84, 6, WINTER_HAT);
+fs.writeFileSync(path.join(OUT, "hero-arch.svg"), winterHero(kit("#F2B84B"), portrait));
+if (process.argv.includes("--profile-only")) process.exit(0);
+
 const stats = githubStats();
 fs.mkdirSync(OUT, { recursive: true });
 const LEET = await leetData(LEET_USER).catch((e) => (console.warn("leetcode: пропущено,", e.message), null));

@@ -34,6 +34,23 @@ export function createKit({ golos, mono, accent }) {
     return f.layout(str).advanceWidth / f.unitsPerEm * size + Math.max(0, [...str].length - 1) * ls;
   }
 
+  /** Draw labels independently of font loading in SVG image mode. */
+  function outlineText(x, y, label, { size, weight = 400, mono = false, fill }) {
+    const font = face(mono, weight);
+    const { glyphs, positions } = font.layout(label);
+    const scale = size / font.unitsPerEm;
+    let advance = 0;
+    const paths = glyphs.map((glyph, index) => {
+      const { xAdvance, xOffset, yOffset } = positions[index];
+      const offset = advance + xOffset;
+      advance += xAdvance;
+      return glyph.path.commands.length
+        ? `<path transform="translate(${offset} ${yOffset})" d="${glyph.path.toSVG()}"/>`
+        : "";
+    });
+    return `<g transform="translate(${x} ${y}) scale(${scale} ${-scale})" fill="${fill}">${paths.join("")}</g>`;
+  }
+
   /** Перенос по словам с учётом *акцента*: строки — массивы [текст, акцент?]. \n — принудительный перенос. */
   function wrap(s, maxW, size, weight = 400, opts = {}) {
     const lines = [];
@@ -214,7 +231,7 @@ ${fontCss(fg, fm)}
     }
   }
 
-  return { A, P, T, esc, plain, width, wrap, lineW, spans, lines, fitText, fitSize, one, svg, delay, card, chip, sectionHead, badge, iconBox, button, build, fontCss };
+  return { A, P, T, esc, plain, width, outlineText, wrap, lineW, spans, lines, fitText, fitSize, one, svg, delay, card, chip, sectionHead, badge, iconBox, button, build, fontCss };
 }
 
 // Иконки 24×24 (stroke)

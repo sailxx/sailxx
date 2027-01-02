@@ -1,31 +1,26 @@
 <p align="center">
-  <img src="assets/hero-arch.svg?v=3" width="100%" alt="Hi, I'm Vlad — developer and independent builder">
+  <img src="assets/hero-arch.svg?v=4" width="100%" alt="Vlad Arkhitkov (@sailxx) — full-stack developer building desktop tools and cross-platform apps">
 </p>
 
 <p align="center">
+  <a href="https://sailxx.github.io">Portfolio</a> ·
   <a href="https://t.me/arkhitkovv">Telegram</a> ·
   <a href="https://leetcode.com/u/sailixx/">LeetCode</a>
 </p>
 
 ## About me
 
-I'm Vlad, a developer who builds apps and desktop tools and experiments with UI design. I enjoy turning ideas into practical projects, learning new technologies, and building PCs.
-
+I build desktop utilities and apps for everyday use. I like working where the interface meets the OS, from showing coding-agent activity in an overlay to controlling each app's volume from the system tray.
 
 ## Featured projects
 
-| [FITTER-AI](https://github.com/sailxx/FITTER-AI) | [Okto](https://github.com/sailxx/Okto) |
-| --- | --- |
-| A Telegram bot that estimates calories from meal photos. | A planner for Android, Windows, and the web with tasks, a calendar, and a focus timer. |
-| **Telegram · AI** | **Productivity · Cross-platform** |
-
-| [Tobi](https://github.com/sailxx/Tobi) | [TrayMixer](https://github.com/sailxx/TrayMixer) |
-| --- | --- |
-| A Windows 11 app for monitoring Claude Code, Codex, and Cursor and approving actions in one click. | A system tray mixer for per-app volume on Windows 11 and Linux (preview). |
-| **Desktop · Developer tools** | **Desktop · Audio** |
+- **[Tobi](https://github.com/sailxx/Tobi)** streams Claude Code, Codex, and Cursor activity into a desktop overlay with file diffs.
+- **[TrayMixer](https://github.com/sailxx/TrayMixer)** puts per-app volume controls in the system tray on Windows 11 and Linux (preview).
+- **[Okto](https://github.com/sailxx-apps/Okto)** brings tasks, a calendar, and a focus timer to Android, Windows, and the web.
+- **[FITTER-AI](https://github.com/sailxx/FITTER-AI)** estimates calories from meal photos in Telegram.
 
 <p align="center">
-  <img src="assets/activity.svg?v=2" width="100%" alt="GitHub public contribution calendar for sailxx">
+  <img src="assets/activity.svg?v=3" width="100%" alt="GitHub activity — public contributions and active days over the last year">
 </p>
 
 <details>
