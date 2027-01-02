@@ -2,7 +2,7 @@ import { esc } from "./kit.mjs";
 
 const INK = "#22232a";
 const MUTED = "#495160";
-const AMBER = "#784b18";
+const RED = "#92464b";
 
 function panel(height, label, content) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="${height}" viewBox="0 0 880 ${height}" role="img" aria-label="${esc(label)}">
@@ -15,39 +15,43 @@ ${content}
 function snowfall() {
   // Two repeating tiles keep the particle density constant across loop boundaries.
   return [0, 1].map((layer) => {
+    const height = layer === 0 ? 88 : 132;
     let seed = 41 + layer * 113;
     const random = () => {
       seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
       return seed / 2 ** 32;
     };
-    const flakes = Array.from({ length: layer === 0 ? 31 : 17 }, () => {
+    const flakes = Array.from({ length: layer === 0 ? 11 : 9 }, () => {
       const x = (random() * 265 - 7).toFixed(1);
-      const y = Math.floor(random() * 264);
+      const y = Math.floor(random() * height);
       const size = (layer + .65 + random() * 1.25).toFixed(1);
       const opacity = (.25 + random() * .38).toFixed(2);
       return `<rect x="${x}" y="${y}" width="${size}" height="${size}" rx=".5" opacity="${opacity}"/>`;
     }).join("");
-    return `<g class="snow snow-${layer}" fill="#f3f7ff">${flakes}<g transform="translate(0 -264)">${flakes}</g></g>`;
+    const tiles = Array.from({ length: 264 / height + 1 }, (_, index) =>
+      `<g transform="translate(0 ${(index - 1) * height})">${flakes}</g>`
+    ).join("");
+    return `<g class="snow snow-${layer}" style="--fall:${height}px" fill="#f3f7ff">${tiles}</g>`;
   }).join("");
 }
 
 const MOTION = `<style>
-.snow{animation:snowfall 28s linear infinite}
-.snow-1{animation-duration:18s;animation-delay:-4s}
+.snow{animation:snowfall 10s linear infinite}
+.snow-1{animation-delay:-4s}
 .portrait-head,.portrait-cup,.winter-hat{transform-box:fill-box}
 .portrait-head{transform-origin:50% 93%;animation:nod 10s ease-in-out infinite}
 .portrait-cup{transform-origin:0 85%;animation:toast 10s ease-in-out infinite}
 .winter-hat{transform-origin:48% 93%;animation:hat-sway 10s ease-in-out infinite}
-.portrait-eyes{animation:blink 7s step-end infinite}
-.portrait-lids{opacity:0;animation:lids 7s step-end infinite}
-.portrait-steam{fill:#fff4dc;opacity:0;animation:steam 4s ease-out infinite}
-.steam-1{animation-delay:-1.3s}.steam-2{animation-delay:-2.6s}
-@keyframes snowfall{from{transform:translateY(0)}to{transform:translateY(264px)}}
+.portrait-eyes{animation:blink 10s step-end infinite}
+.portrait-lids{opacity:0;animation:lids 10s step-end infinite}
+.portrait-steam{fill:#fff4dc;opacity:0;animation:steam 5s ease-out infinite}
+.steam-1{animation-delay:-1.67s}.steam-2{animation-delay:-3.33s}
+@keyframes snowfall{from{transform:translateY(0)}to{transform:translateY(var(--fall))}}
 @keyframes nod{0%,12%,58%,100%{transform:none}32%{transform:rotate(2deg) translateY(.5px)}78%{transform:rotate(-.8deg)}}
 @keyframes toast{0%,12%,58%,100%{transform:none}32%{transform:translateY(-4px) rotate(-5deg)}}
 @keyframes hat-sway{0%,15%,66%,100%{transform:none}36%{transform:rotate(1.7deg)}80%{transform:rotate(-1.3deg)}}
-@keyframes blink{0%,44%,100%{opacity:1}42%{opacity:0}}
-@keyframes lids{0%,44%,100%{opacity:0}42%{opacity:1}}
+@keyframes blink{0%,31%,83%,100%{opacity:1}30%,82%{opacity:0}}
+@keyframes lids{0%,31%,83%,100%{opacity:0}30%,82%{opacity:1}}
 @keyframes steam{0%,100%{opacity:0}24%{opacity:.55}100%{transform:translate(8px,-24px)}}
 @media (prefers-reduced-motion:reduce){
   .snow,.portrait-head,.portrait-cup,.winter-hat,.portrait-eyes,.portrait-lids,.portrait-steam{animation:none}
@@ -77,8 +81,8 @@ ${MOTION}
   <ellipse cx="126" cy="240" rx="47" ry="7" fill="#283952" opacity=".23"/>
   <g transform="translate(42 -9) scale(.67)" shape-rendering="crispEdges">${portrait}</g>
 </g>
-<path d="M326 82h32" stroke="#be8738" stroke-width="2" stroke-linecap="round"/>
-${text(371, 88, "@sailxx", { size: 19, mono: true, weight: 600, fill: AMBER })}
+<path d="M326 82h32" stroke="#a65b5f" stroke-width="2" stroke-linecap="round"/>
+${text(371, 88, "@sailxx", { size: 19, mono: true, weight: 600, fill: RED })}
 ${text(325, 156, "Vlad Arkhitkov", { size: 62, weight: 800, fill: INK })}
 ${text(328, 205, "Full-stack developer", { size: 31, weight: 600, fill: INK })}
 ${text(328, 244, "Desktop tools and cross-platform apps", { size: 24, fill: MUTED })}

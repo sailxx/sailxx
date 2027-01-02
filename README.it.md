@@ -1,15 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · **Italiano** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad (sailxx) - profilo dello sviluppatore, progetti e informazioni di contatto.">
+  <img src="assets/hero-winter.gif" width="100%" alt="Vlad (sailxx) - profilo dello sviluppatore, progetti e informazioni di contatto.">
 </p>
 
 <p align="center">
   <img src="assets/featured.svg" width="100%" alt="Progetti in evidenza: FITTER - AI stima le calorie dalle foto dei pasti, Okto ti aiuta a pianificare la tua giornata, Tobi monitora gli agenti di codifica AI e TrayMixer controlla il volume per app dalla barra delle applicazioni.">
-</p>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Progetti in primo piano

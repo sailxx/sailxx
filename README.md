@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-arch.svg?v=4" width="100%" alt="Vlad Arkhitkov (@sailxx) — full-stack developer building desktop tools and cross-platform apps">
+  <img src="assets/hero-winter.gif" width="100%" alt="Vlad Arkhitkov (@sailxx) — full-stack developer building desktop tools and cross-platform apps">
 </p>
 
 <p align="center">
@@ -18,10 +18,6 @@ I build desktop utilities and apps for everyday use. I like working where the in
 - **[TrayMixer](https://github.com/sailxx/TrayMixer)** puts per-app volume controls in the system tray on Windows 11 and Linux (preview).
 - **[Okto](https://github.com/sailxx-apps/Okto)** brings tasks, a calendar, and a focus timer to Android, Windows, and the web.
 - **[FITTER-AI](https://github.com/sailxx/FITTER-AI)** estimates calories from meal photos in Telegram.
-
-<p align="center">
-  <img src="assets/activity.svg?v=3" width="100%" alt="GitHub activity — public contributions and active days over the last year">
-</p>
 
 <details>
   <summary>README languages</summary>

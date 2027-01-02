@@ -1,15 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · **Gaeilge** · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — próifíl forbróra, tionscadail, agus faisnéis teagmhála.">
+  <img src="assets/hero-winter.gif" width="100%" alt="Vlad ( sailxx ) — próifíl forbróra, tionscadail, agus faisnéis teagmhála.">
 </p>
 
 <p align="center">
   <img src="assets/featured.svg" width="100%" alt="Tionscadail faoi thrácht: FITTER - Measann AI calories ó ghrianghraif bhéile, cabhraíonn Okto leat do lá a phleanáil, déanann Tobi monatóireacht ar ghníomhairí códaithe AI, agus rialaíonn TrayMixer toirt in aghaidh an iarratais ón tráidire córais.">
-</p>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Tionscadail faoi thrácht

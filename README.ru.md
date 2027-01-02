@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-arch.svg?v=4" width="100%" alt="Влад Архитков (@sailxx) — фулстек-разработчик, создаю десктопные утилиты и кроссплатформенные приложения">
+  <img src="assets/hero-winter.gif" width="100%" alt="Влад Архитков (@sailxx) — фулстек-разработчик, создаю десктопные утилиты и кроссплатформенные приложения">
 </p>
 
 <p align="center">
@@ -18,10 +18,6 @@
 - **[TrayMixer](https://github.com/sailxx/TrayMixer)** добавляет управление громкостью отдельных приложений в системном трее Windows 11 и Linux (предварительная версия).
 - **[Okto](https://github.com/sailxx-apps/Okto)** объединяет задачи, календарь и таймер фокусировки для Android, Windows и веба.
 - **[FITTER-AI](https://github.com/sailxx/FITTER-AI)** оценивает калорийность еды по фото в Telegram.
-
-<p align="center">
-  <img src="assets/activity.svg?v=3" width="100%" alt="Активность на GitHub — публичные вклады и активные дни за последний год">
-</p>
 
 <details>
   <summary>Языки README</summary>

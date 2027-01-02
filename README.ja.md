@@ -1,15 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Čeština](README.cs.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · **日本語** · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — 開発者のプロフィール、プロジェクト、連絡先情報。">
+  <img src="assets/hero-winter.gif" width="100%" alt="Vlad ( sailxx ) — 開発者のプロフィール、プロジェクト、連絡先情報。">
 </p>
 
 <p align="center">
   <img src="assets/featured.svg" width="100%" alt="注目のプロジェクト: FITTER - AI は食事の写真からカロリーを推定し、Okto は 1 日の計画を支援し、Tobi は AI コーディング エージェントを監視し、TrayMixer はシステム トレイからアプリごとのボリュームを制御します。">
-</p>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## 注目のプロジェクト

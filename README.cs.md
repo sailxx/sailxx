@@ -1,15 +1,11 @@
 [English](README.md) · [العربية](README.ar.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **Čeština** · [Français](README.fr.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Bahasa Indonesia](README.id.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Polski](README.pl.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Українська](README.uk.md) · [اردو](README.ur.md) · [ئۇيغۇرچە](README.ug.md) · [Tiếng Việt](README.vi.md)
 
 <p align="center">
-  <img src="assets/hero-arch.svg" width="100%" alt="Vlad ( sailxx ) — profil vývojáře, projekty a kontaktní informace.">
+  <img src="assets/hero-winter.gif" width="100%" alt="Vlad ( sailxx ) — profil vývojáře, projekty a kontaktní informace.">
 </p>
 
 <p align="center">
   <img src="assets/featured.svg" width="100%" alt="Vybrané projekty: FITTER - AI odhaduje kalorie z fotografií jídla, Okto vám pomůže naplánovat si den, Tobi monitoruje kódovací agenty AI a TrayMixer ovládá objem jednotlivých aplikací ze systémové lišty.">
-</p>
-
-<p align="center">
-  <img src="assets/activity.svg" width="100%" alt="GitHub public contribution calendar for sailxx">
 </p>
 
 ## Doporučené projekty
