@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-winter.gif" width="100%" alt="Влад Архитков (@sailxx) — фулстек-разработчик, создаю десктопные утилиты и кроссплатформенные приложения">
+  <img src="assets/hero-winter.webp" width="100%" alt="Влад Архитков (@sailxx) — фулстек-разработчик, создаю десктопные утилиты и кроссплатформенные приложения">
 </p>
 
 <p align="center">

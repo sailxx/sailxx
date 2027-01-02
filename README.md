@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-winter.gif" width="100%" alt="Vlad Arkhitkov (@sailxx) — full-stack developer building desktop tools and cross-platform apps">
+  <img src="assets/hero-winter.webp" width="100%" alt="Vlad Arkhitkov (@sailxx) — full-stack developer building desktop tools and cross-platform apps">
 </p>
 
 <p align="center">
